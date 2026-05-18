@@ -1,0 +1,14 @@
+path: D:/vision app/safevision-ai/backend/train/data
+train: D:/vision app/safevision-ai/backend/train/data/train/images
+val: D:/vision app/safevision-ai/backend/train/data/valid/images
+test: D:/vision app/safevision-ai/backend/train/data/test/images
+
+nc: 6
+
+names:
+  0: head
+  1: helmet
+  2: hi-viz helmet
+  3: hi-viz vest
+  4: person
+  5: random
